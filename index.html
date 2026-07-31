@@ -1,140 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thursday – A Gentle Blessing</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thursday – A Gentle Blessing</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    <!-- Google Fonts for elevated typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 
-    body {
-      font-family: "Georgia", serif;
-      background: linear-gradient(135deg, #f7f9fc, #eef4f7);
-      color: #2c3e50;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      padding: 30px;
-      background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
-    }
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    .card {
-      max-width: 850px;
-      background: white;
-      padding: 50px;
-      border-radius: 18px;
-      box-shadow: 0 15px 35px rgba(0, 0, 0, .12);
-      line-height: 1.9;
-      position: relative;
-      overflow: hidden;
-      animation: fadeIn 1.5s ease-in-out;
-    }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: radial-gradient(circle at 50% 0%, #f4f8f9, #e2ebf0);
+            color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
 
-    .card::before {
-      content: "";
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: radial-gradient(circle, rgba(255, 223, 186, 0.2), transparent 70%);
-      transform: rotate(25deg);
-    }
+        .card {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(31, 78, 95, 0.08),
+                        0 1px 3px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s ease;
+        }
 
-    h1 {
-      text-align: center;
-      color: #1f4e5f;
-      margin-bottom: 8px;
-      font-size: 2.4rem;
-      letter-spacing: 1px;
-    }
+        /* Visual Header Image Banner */
+        .hero-banner {
+            position: relative;
+            width: 100%;
+            height: 280px;
+            overflow: hidden;
+        }
 
-    h2 {
-      text-align: center;
-      font-weight: normal;
-      color: #7b8a8b;
-      margin-bottom: 35px;
-      font-style: italic;
-      font-size: 1.3rem;
-    }
+        .hero-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.9) contrast(0.95);
+        }
 
-    p {
-      font-size: 1.15rem;
-      text-align: justify;
-      margin-bottom: 20px;
-    }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(31, 78, 95, 0.2), rgba(255, 255, 255, 1));
+        }
 
-    .dua {
-      margin-top: 35px;
-      padding-top: 25px;
-      border-top: 1px solid #d9e3e8;
-      text-align: center;
-      font-style: italic;
-      color: #3d566e;
-      background: #f9f9fb;
-      padding: 20px;
-      border-radius: 12px;
-      box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
-    }
+        .card-content {
+            padding: 20px 50px 50px 50px;
+            position: relative;
+        }
 
-    footer {
-      margin-top: 35px;
-      text-align: center;
-      color: #8b9aa5;
-      font-size: .9rem;
-      letter-spacing: 0.5px;
-    }
+        .badge {
+            display: inline-block;
+            background: #eef6f8;
+            color: #1f4e5f;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 500;
+            margin: 0 auto 20px auto;
+        }
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
+        .header-group {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            color: #1f4e5f;
+            margin-bottom: 12px;
+            font-size: 2.3rem;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            color: #687a7c;
+            font-style: italic;
+            font-size: 1.25rem;
+        }
+
+        .divider {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #c4d5dc, transparent);
+            margin: 25px auto 0 auto;
+        }
+
+        .prose {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            line-height: 2.1;
+            color: #34495e;
+            text-align: center;
+        }
+
+        .prose p {
+            margin-bottom: 28px;
+        }
+
+        .prose p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            color: #1f4e5f;
+            font-weight: 600;
+            position: relative;
+            display: inline-block;
+        }
+
+        .dua-container {
+            margin-top: 40px;
+            padding: 30px 35px;
+            background: linear-gradient(135deg, #f7fbfc 0%, #f0f6f8 100%);
+            border-radius: 16px;
+            border-left: 4px solid #1f4e5f;
+            text-align: center;
+            position: relative;
+        }
+
+        .dua-title {
+            font-family: 'Cinzel', serif;
+            font-size: 0.9rem;
+            letter-spacing: 1.5px;
+            color: #1f4e5f;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .dua {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #2c3e50;
+            font-size: 1.15rem;
+            line-height: 1.9;
+        }
+
+        .amin {
+            display: block;
+            margin-top: 15px;
+            font-family: 'Cinzel', serif;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 3px;
+            color: #1f4e5f;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #8b9aa5;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 640px) {
+            .card-content {
+                padding: 10px 25px 35px 25px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .prose {
+                font-size: 1.05rem;
+                line-height: 1.9;
+            }
+            .hero-banner {
+                height: 200px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-  <div class="card">
-    <h1>Thursday – A Gentle Blessing</h1>
-    <h2>A quiet reminder that some moments stay with the heart.</h2>
 
-    <p>
-      Alhamdulillah for the blessings that arrive gently.
-      Sometimes Allah allows an ordinary day to become an extraordinary memory.
-      A simple conversation, a shared meal, peaceful silence, and sincere smiles—
-      nothing grand, yet everything meaningful.
-    </p>
-
-    <p>
-      Perhaps this is how Allah places <strong>Sakīnah</strong> into the heart.
-      When another person's happiness begins to bring peace to your own,
-      their dreams become part of your du'ā,
-      and their well-being quietly becomes something you carry with you.
-      Not because you possess them,
-      but because Allah has allowed your hearts to care for one another.
-    </p>
-
-    <p>
-      Some blessings do not announce themselves.
-      They simply leave the heart softer than they found it.
-    </p>
-
-    <div class="dua">
-      May Allah place barakah in every relationship built upon sincerity,
-      fill our hearts with mawaddah (love) and raḥmah (mercy),
-      protect what is beautiful,
-      and guide every step toward what pleases Him.
-      Āmīn.
+<div class="card">
+    <!-- Visual Image Banner -->
+    <div class="hero-banner">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Serene sunrise over calm waters">
+        <div class="hero-overlay"></div>
     </div>
 
-    <footer>
-      Thursday • Alhamdulillah 🤍
-    </footer>
-  </div>
+    <div class="card-content">
+        <div class="header-group">
+            <span class="badge">Reflection</span>
+            <h1>Thursday – A Gentle Blessing</h1>
+            <h2>A quiet reminder that some moments stay with the heart.</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="prose">
+            <p>
+                Alhamdulillah for the blessings that arrive gently. 
+                Sometimes Allah allows an ordinary day to become an extraordinary memory. 
+                A simple conversation, a shared meal, peaceful silence, and sincere smiles—nothing grand, yet everything meaningful.
+            </p>
+
+            <p>
+                Perhaps this is how Allah places <span class="highlight">Sakīnah</span> into the heart. 
+                When another person's happiness begins to bring peace to your own, 
+                their dreams become part of your du'ā, and their well-being quietly becomes something you carry with you. 
+                Not because you possess them, but because Allah has allowed your hearts to care for one another.
+            </p>
+
+            <p>
+                Some blessings do not announce themselves. 
+                They simply leave the heart softer than they found it.
+            </p>
+        </div>
+
+        <div class="dua-container">
+            <div class="dua-title">A Supplication</div>
+            <div class="dua">
+                May Allah place barakah in every relationship built upon sincerity, 
+                fill our hearts with mawaddah (love) and raḥmah (mercy), 
+                protect what is beautiful, and guide every step toward what pleases Him.
+                <span class="amin">Āmīn</span>
+            </div>
+        </div>
+
+        <footer>
+            Thursday • Alhamdulillah 🤍
+        </footer>
+    </div>
+</div>
+
 </body>
 </html>
+
